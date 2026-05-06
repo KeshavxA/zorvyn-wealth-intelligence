@@ -21,7 +21,7 @@ export default function AIAdvisor({ userData }) {
 
     return (
         <div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-3xl overflow-hidden relative shadow-sm">
-            {/* Background Glow */}
+       
             <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 dark:bg-indigo-500/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
             
             <div className="p-6 relative z-10">

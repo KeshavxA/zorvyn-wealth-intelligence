@@ -6,14 +6,12 @@ export default function HealthScoreGauge({ scoreData }) {
     const { score } = scoreData;
     const rating = getScoreRating(score);
     
-    // SVG Path for the arc
     const size = 180;
     const strokeWidth = 14;
     const center = size / 2;
     const radius = center - strokeWidth;
     const circumference = 2 * Math.PI * radius;
     
-    // We only want a semi-circle (half arc)
     const arcLength = circumference / 2;
     const strokeDashoffset = arcLength - (score / 100) * arcLength;
 
@@ -31,7 +29,7 @@ export default function HealthScoreGauge({ scoreData }) {
 
             <div className="relative flex items-center justify-center pt-4">
                 <svg width={size} height={size / 1.5} className="transform -rotate-0">
-                    {/* Background Arc */}
+                  
                     <path
                         d={`M ${strokeWidth},${size / 1.5} A ${radius},${radius} 0 0 1 ${size - strokeWidth},${size / 1.5}`}
                         fill="none"
@@ -40,7 +38,7 @@ export default function HealthScoreGauge({ scoreData }) {
                         strokeWidth={strokeWidth}
                         strokeLinecap="round"
                     />
-                    {/* Progress Arc */}
+                
                     <motion.path
                         initial={{ strokeDashoffset: arcLength }}
                         animate={{ strokeDashoffset }}
